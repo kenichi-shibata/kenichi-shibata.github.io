@@ -1,5 +1,5 @@
 ---
-title: "Kenichi Shibata old cv"
+title: "Kenichi Shibata CV"
 date: 2024-03-25T14:30:00+01:00
 draft: false
 ---
@@ -16,11 +16,16 @@ _________________
 
 ## Professional Summary
 
-An innovative DevSecOps leader with over a decade of experience architecting and optimizing cloud infrastructure and security solutions. I excel at driving integration of cutting-edge practices into software development lifecycles to enhance security, reduce costs, and boost efficiency. My expertise has been recognized through speaking engagements at major events like AWS Summit, QCon, and Cloud Expo Europe. As the author of "Cloud Native Monitoring" and "Cloud Native Observability" (O'Reilly Media), and a regular contributor to technical publications, I'm passionate about sharing knowledge and mentorship. I'm seeking an opportunity to leverage my extensive cloud security, DevOps, and authorship background to drive success for a forward-thinking organization.
+Security architect and former DevSecOps lead with over a decade of experience in infrastructure, cloud and security. My current work spans on-premises, cloud and colocation environments, including security architecture, assessment and assurance for AI data centres. I have led a DevSecOps engineering team, built security into software delivery, and spoken at AWS Summit, QCon and Cloud Expo Europe. I am the author of *Cloud Native Monitoring* and *Cloud Native Observability* (O'Reilly Media).
 
 ## Work Experience
 
-### Lead DevSecOps, esure Group, Reigate, UK (2022 - Present)
+### Security Architect, G-Research (2026-01 - Present)
+
+- Work on security architecture across on-premises infrastructure, cloud platforms and colocation environments.
+- Contribute to security assessments, assurance and architecture for AI data centre infrastructure.
+
+### Lead DevSecOps, esure Group, Reigate, UK (2022 - 2025-12)
 
 - Founded and directed a team of 5 DevSecOps engineers, integrating security measures into the Software Development Life Cycle (SDLC) at esure focusing on AWS cloud
 - Crafted the strategic vision and roadmap for the DevSecOps function
