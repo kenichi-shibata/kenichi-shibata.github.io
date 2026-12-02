@@ -24,6 +24,16 @@ Security architect and former DevSecOps lead with over a decade of experience in
 
 - Work on security architecture across on-premises infrastructure, cloud platforms and colocation environments.
 - Contribute to security assessments, assurance and architecture for AI data centre infrastructure.
+- Led the security decision on privileged management access to shared AI compute, securing approval for an initial phase with expansion gated on further review.
+- Mapped a software supply-chain compromise path into AI compute infrastructure with engineering peers, and briefed management on the exposure and the assurance needed.
+- Threat-modelled the confidentiality of an AI gateway end to end, covering build pipelines, privileged runtime access and routing to external model providers.
+- Designed network segmentation for colocated infrastructure, with defined workload boundaries and an observation-first path to enforcement.
+- Shaped security investment in colocation by tying funding recommendations to defined engineering and assurance milestones.
+- Defined hybrid-cloud trust boundaries, separating network connectivity from the identity and resource policies that actually authorise each operation.
+- Set build-chain assurance conditions for a root CA hardware change, challenging reliance on an unverified preparation toolchain.
+- Found automated approval paths that undermined the independent-review guarantees claimed for cloud-credential infrastructure.
+- Defined controls for transferring sensitive source code to third parties, binding reviewed revisions, authorised content and destination receipt.
+- Built security-review automation that binds evidence to exact code revisions and rejects incomplete reviews instead of reporting them as clean.
 
 ### Lead DevSecOps, esure Group, Reigate, UK (2022 - 2025-12)
 
