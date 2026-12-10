@@ -22,18 +22,13 @@ Security architect and former DevSecOps lead with over a decade of experience in
 
 ### Security Architect, G-Research (2026-01 - Present)
 
-- Work on security architecture across on-premises infrastructure, cloud platforms and colocation environments.
-- Contribute to security assessments, assurance and architecture for AI data centre infrastructure.
-- Led the security decision on privileged management access to shared AI compute, securing approval for an initial phase with expansion gated on further review.
-- Mapped a software supply-chain compromise path into AI compute infrastructure with engineering peers, and briefed management on the exposure and the assurance needed.
-- Threat-modelled the confidentiality of an AI gateway end to end, covering build pipelines, privileged runtime access and routing to external model providers.
-- Designed network segmentation for colocated infrastructure, with defined workload boundaries and an observation-first path to enforcement.
-- Shaped security investment in colocation by tying funding recommendations to defined engineering and assurance milestones.
-- Defined hybrid-cloud trust boundaries, separating network connectivity from the identity and resource policies that actually authorise each operation.
-- Set build-chain assurance conditions for a root CA hardware change, challenging reliance on an unverified preparation toolchain.
-- Found automated approval paths that undermined the independent-review guarantees claimed for cloud-credential infrastructure.
-- Defined controls for transferring sensitive source code to third parties, binding reviewed revisions, authorised content and destination receipt.
-- Built security-review automation that binds evidence to exact code revisions and rejects incomplete reviews instead of reporting them as clean.
+Security architecture and assurance for AI data centres and hybrid infrastructure across on-premises, cloud and colocation environments.
+
+- Led the security review of privileged access to AI infrastructure, securing approval for an initial phase while requiring a separate review before expansion.
+- Worked with engineers to assess software supply-chain risks in AI infrastructure, briefed management, and defined tests to verify that privileged deployments require approval for the exact change being made.
+- Designed a phased network segmentation architecture for colocation, defining workload boundaries and how to observe policy behaviour before enforcement. Engineering later referenced the design in its implementation documentation.
+- Threat-modelled an AI service from build to runtime, defining checks for what data could leave the service, where it could go and whose identity authorised the transfer.
+- Built and merged shared security-review tooling that ties evidence to the exact code revision and rejects incomplete reviews rather than reporting them as clean.
 
 ### Lead DevSecOps, esure Group, Reigate, UK (2022 - 2025-12)
 
