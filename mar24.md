@@ -24,11 +24,16 @@ Security architect and former DevSecOps lead with over a decade of experience in
 
 Security architecture and assurance for AI data centres and hybrid infrastructure across on-premises, cloud and colocation environments.
 
-- Led the security review of privileged access to AI infrastructure, securing approval for an initial phase while requiring a separate review before expansion.
-- Worked with engineers to assess software supply-chain risks in AI infrastructure, briefed management, and defined tests to verify that privileged deployments require approval for the exact change being made.
-- Designed a phased network segmentation architecture for colocation, defining workload boundaries and how to observe policy behaviour before enforcement. Engineering later referenced the design in its implementation documentation.
-- Threat-modelled an AI service from build to runtime, defining checks for what data could leave the service, where it could go and whose identity authorised the transfer.
-- Built and merged shared security-review tooling that ties evidence to the exact code revision and rejects incomplete reviews rather than reporting them as clean.
+- Secured first-phase approval for a privileged-access design for AI infrastructure, keeping wider rollout outside the approved scope.
+- Turned a software supply-chain risk in AI infrastructure into a formal risk record with explicit treatment and closure requirements, and briefed management on the evidence needed to close it.
+- Defined acceptance tests for privileged deployments: an approval must apply to the exact change being deployed, and the workflow must reject unauthorised changes and stale approvals.
+- Designed a phased network segmentation architecture for colocation that engineering cited in its implementation documentation. The rollout plan called for observing policy behaviour before enforcing it in production.
+- Built the security case for colocation investment around engineering milestones and defined the operating tests that individual workstream sign-offs would not cover.
+- Built a hybrid-cloud trust model that separates network reachability from authorisation, then defined the evidence a supplier-operated cloud needed before entering a connected pilot.
+- Threat-modelled an AI service from build to runtime and specified tests for which data could leave the service, which destinations could receive it and whose identity authorised the transfer.
+- Set signing-readiness criteria for certificate authority changes, requiring verified build inputs and working certificate revocation distribution before signing.
+- Designed a third-party source-code transfer review that ties owner consent to exact revisions, covers repository history and branches, and requires evidence that the intended recipient received the reviewed package.
+- Built and merged a shared security-review engine to replace inconsistent repository checks. It ties findings to exact code revisions and rejects incomplete evidence instead of reporting a partial run as clean.
 
 ### Lead DevSecOps, esure Group, Reigate, UK (2022 - 2025-12)
 
