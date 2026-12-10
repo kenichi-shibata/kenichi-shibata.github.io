@@ -24,16 +24,16 @@ Security architect and former DevSecOps lead with over a decade of experience in
 
 Security architecture and assurance for AI data centres and hybrid infrastructure across on-premises, cloud and colocation environments.
 
-- Secured first-phase approval for a privileged-access design for AI infrastructure, keeping wider rollout outside the approved scope.
+- Secured first-phase approval for privileged access to AI infrastructure, with wider rollout outside the approved scope.
+- Built and merged a shared security-review engine to replace inconsistent checks across repository and code-change workflows. It ties findings to exact code revisions and rejects incomplete reviews instead of reporting them as clean.
+- Designed a phased colocation segmentation architecture that engineering cited in its implementation documentation, with a rollout plan to observe policy behaviour before enforcing it in production.
 - Turned a software supply-chain risk in AI infrastructure into a formal risk record with explicit treatment and closure requirements, and briefed management on the evidence needed to close it.
 - Defined acceptance tests for privileged deployments: an approval must apply to the exact change being deployed, and the workflow must reject unauthorised changes and stale approvals.
-- Designed a phased network segmentation architecture for colocation that engineering cited in its implementation documentation. The rollout plan called for observing policy behaviour before enforcing it in production.
 - Built the security case for colocation investment around engineering milestones and defined the operating tests that individual workstream sign-offs would not cover.
 - Built a hybrid-cloud trust model that separates network reachability from authorisation, then defined the evidence a supplier-operated cloud needed before entering a connected pilot.
 - Threat-modelled an AI service from build to runtime and specified tests for which data could leave the service, which destinations could receive it and whose identity authorised the transfer.
 - Set signing-readiness criteria for certificate authority changes, requiring verified build inputs and working certificate revocation distribution before signing.
 - Designed a third-party source-code transfer review that ties owner consent to exact revisions, covers repository history and branches, and requires evidence that the intended recipient received the reviewed package.
-- Built and merged a shared security-review engine to replace inconsistent repository checks. It ties findings to exact code revisions and rejects incomplete evidence instead of reporting a partial run as clean.
 
 ### Lead DevSecOps, esure Group, Reigate, UK (2022 - 2025-12)
 
