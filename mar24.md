@@ -24,16 +24,17 @@ Security architect and former DevSecOps lead with over a decade of experience in
 
 Security architecture and assurance for AI data centres and hybrid infrastructure across on-premises, cloud and colocation environments.
 
-- Secured first-phase approval for privileged access to AI infrastructure, with wider rollout outside the approved scope.
-- Built and merged a shared security-review engine to replace inconsistent checks across repository and code-change workflows. It ties findings to exact code revisions and rejects incomplete reviews instead of reporting them as clean.
-- Designed a phased colocation segmentation architecture that engineering cited in its implementation documentation, with a rollout plan to observe policy behaviour before enforcing it in production.
-- Turned a software supply-chain risk in AI infrastructure into a formal risk record with explicit treatment and closure requirements, and briefed management on the evidence needed to close it.
-- Defined acceptance tests for privileged deployments: an approval must apply to the exact change being deployed, and the workflow must reject unauthorised changes and stale approvals.
-- Built the security case for colocation investment around engineering milestones and defined the operating tests that individual workstream sign-offs would not cover.
-- Built a hybrid-cloud trust model that separates network reachability from authorisation, then defined the evidence a supplier-operated cloud needed before entering a connected pilot.
-- Threat-modelled an AI service from build to runtime and specified tests for which data could leave the service, which destinations could receive it and whose identity authorised the transfer.
-- Set signing-readiness criteria for certificate authority changes, requiring verified build inputs and working certificate revocation distribution before signing.
-- Designed a third-party source-code transfer review that ties owner consent to exact revisions, covers repository history and branches, and requires evidence that the intended recipient received the reviewed package.
+1. Took an AI infrastructure access proposal through review to first-phase approval, defining the operating scope and retaining separate approval for wider rollout.
+2. Built and merged a shared security-review engine that ties findings to exact code revisions and rejects incomplete evidence. Validated it through regression and workflow tests and documented repeatable operation and recovery.
+3. Designed a phased colocation segmentation proposal that engineering referenced in implementation and testing documentation, with an observation-first rollout plan and defined acceptance criteria. Built the investment case around engineering milestones and operating tests spanning individual workstreams.
+4. Translated peer-informed AI software supply-chain analysis into a formal risk record and management briefing, with treatment and closure requirements. Defined deployment acceptance tests covering exact-change approval, unauthorised changes and stale authorisation.
+5. Built a hybrid-cloud trust model separating network reachability from authorisation. Grounded cloud assessments in infrastructure code and identity evidence, defining least-privilege requirements and entry criteria for a supplier-operated connected pilot.
+6. Threat-modelled an AI service from build to runtime, specifying confidentiality tests for payloads, destinations and originating identity. Advised on delegated AI-agent access with bounded privileges, human accountability and audit requirements.
+7. Set signing-readiness criteria for certificate-authority changes, requiring verified build inputs and working certificate revocation distribution. Supported the assessment with design reconciliation and live service checks.
+8. Designed a third-party source-code transfer review linking owner consent to exact revisions, including repository history and branches. Defined destination-receipt evidence and document-sharing checks covering embedded content, provenance and intermediate-copy handling.
+9. Developed time-bounded infrastructure risk proposals with explicit scope, compensating safeguards and remediation responsibilities. Defined closure criteria that distinguish accepted risk from evidence that the affected access or exposure has been removed.
+10. Built a TLS and post-quantum cryptography measurement workbench with handshake evidence, controlled test fixtures and historical comparisons. Raised migration-risk recommendations while distinguishing measured key-exchange capability from authentication and trust assurance.
+
 
 ### Lead DevSecOps, esure Group, Reigate, UK (2022 - 2025-12)
 
